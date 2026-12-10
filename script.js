@@ -1,4 +1,4 @@
-script.js.
+
 const player = {
   name: "Egoísta",
   overall: 50,
