@@ -1,0 +1,29 @@
+style.css
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+.panel {
+  border: 1px solid #087acb;
+  box-shadow: 0 0 15px #0066aa33;
+}
+
+h1 {
+  text-shadow: 0 0 15px #00c8ff;
+}
