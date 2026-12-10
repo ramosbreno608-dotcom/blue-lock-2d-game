@@ -1,74 +1,39 @@
 index.html
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BLUE LOCK: EGOIST</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: #080d18;
-  color: white;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-header {
-  padding: 35px 15px;
-  background: linear-gradient(135deg,#07152b,#0755a5);
-}
-h1 { color: #00c8ff; font-size: 32px; }
-main { padding: 25px; }
-.panel {
-  background: #14243a;
-  padding: 22px;
-  border-radius: 15px;
-  margin: 20px auto;
-  max-width: 450px;
-}
-button {
-  background: #00aaff;
-  color: white;
-  border: none;
-  padding: 14px 22px;
-  margin: 8px;
-  border-radius: 8px;
-  font-weight: bold;
-  font-size: 16px;
-}
-button:active { background: #0066aa; }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <header>
 <h1>BLUE LOCK: EGOIST</h1>
 <p>Seu ego será sua maior arma.</p>
 </header>
+
 <main>
 <div class="panel" id="menu">
 <h2>PROJETO EGOIST</h2>
-<p>Bem-vindo ao seu próprio caminho para se tornar o melhor atacante.</p>
+<p>Bem-vindo ao seu caminho para se tornar o melhor atacante.</p>
 <button onclick="startGame()">INICIAR HISTÓRIA</button>
 </div>
+
 <div class="panel" id="story" hidden>
 <h2>CAPÍTULO 1 — O COMEÇO</h2>
 <p>Você está prestes a entrar no projeto Blue Lock.</p>
 <p>Qual será sua primeira decisão?</p>
+
 <button onclick="choose('egoísta')">Jogar para marcar</button>
 <button onclick="choose('coletivo')">Jogar em equipe</button>
+
 <p id="result"></p>
 </div>
 </main>
-<script>
-function startGame() {
- document.getElementById('menu').hidden = true;
- document.getElementById('story').hidden = false;
-}
-function choose(choice) {
- document.getElementById('result').textContent =
- 'Você escolheu o caminho ' + choice + '! Sua história começou.';
-}
-</script>
+
+<script src="script.js"></script>
 </body>
 </html>
